@@ -98,13 +98,16 @@ jobs:
           with open("menu-source.json", "w", encoding="utf-8") as file:
               json.dump(output, file, ensure_ascii=False, indent=2)
 
-          print("Downloaded and extracted elementary breakfast and lunch menus.")
+                    print("Downloaded and extracted elementary breakfast and lunch menus.")
           PY
+
+      - name: Clean up menu data
+        run: python parse_menu.py
 
       - name: Save updated menu data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add menu-source.json
+          git add menu-source.json menu.json
           git diff --cached --quiet || git commit -m "Update school menu source"
           git push
