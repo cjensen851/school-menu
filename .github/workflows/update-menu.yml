@@ -98,7 +98,7 @@ jobs:
           with open("menu-source.json", "w", encoding="utf-8") as file:
               json.dump(output, file, ensure_ascii=False, indent=2)
 
-                    print("Downloaded and extracted elementary breakfast and lunch menus.")
+          print("Downloaded and extracted elementary breakfast and lunch menus.")
           PY
 
       - name: Clean up menu data
