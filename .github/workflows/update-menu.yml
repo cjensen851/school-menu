@@ -26,6 +26,7 @@ jobs:
         run: pip install requests beautifulsoup4 pymupdf
 
       - name: Download current elementary menus
+        continue-on-error: true
         run: |
           python - <<'PY'
           import requests
