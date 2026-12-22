@@ -1,17 +1,77 @@
 {
-  "updated": "2026-11-30T21:52:26.775936-08:00",
+  "updated": "2026-12-21T16:01:24.856118-08:00",
   "days": {
-    "2026-12-01": {
+    "2026-01-01": {
+      "breakfast": [
+        "No school"
+      ],
+      "lunch": [
+        "No school"
+      ]
+    },
+    "2026-01-04": {
+      "breakfast": [
+        "No school"
+      ],
+      "lunch": [
+        "No school"
+      ]
+    },
+    "2026-01-05": {
+      "breakfast": [
+        "Breakfast Bagel Pizza"
+      ],
+      "lunch": [
+        "Crispy or Spicy Chicken Tenders",
+        "Cheese Filled Breadsticks with Marinara"
+      ]
+    },
+    "2026-01-06": {
+      "breakfast": [
+        "Chicken Biscuit"
+      ],
+      "lunch": [
+        "Cheese, Beef Pepperoni, or Pineapple and Beef Pepperoni Pizza"
+      ]
+    },
+    "2026-01-07": {
+      "breakfast": [
+        "Croissant & Yogurt"
+      ],
+      "lunch": [
+        "Beef Mexican Pizza",
+        "Crispy or Spicy Chicken Sandwich or Vegan Patty"
+      ]
+    },
+    "2026-01-08": {
+      "breakfast": [
+        "Beef Sausage, Egg and Cheese Breakfast Wrap (Halal)"
+      ],
+      "lunch": [
+        "Cheese Quesadillas or Cheese and Chicken Quesadillas",
+        "Chicken Nuggets"
+      ]
+    },
+    "2026-01-11": {
+      "breakfast": [
+        "Pancake Puffs"
+      ],
+      "lunch": [
+        "Chicken Katsu",
+        "Hot Dog"
+      ]
+    },
+    "2026-01-12": {
       "breakfast": [
         "Turkey Sausage Breakfast Biscuit Pocket"
       ],
       "lunch": [
-        "Bean and Cheese Burrito",
+        "Green Chile and Cheese Tamales",
         "Cheeseburger, Hamburger, or Vegan Patty",
         "Waffle Fries offered with all meals"
       ]
     },
-    "2026-12-02": {
+    "2026-01-13": {
       "breakfast": [
         "Egg and Cheese Croissant Sandwich"
       ],
@@ -19,7 +79,7 @@
         "Cheese, Beef Pepperoni, or Veggie Pizza"
       ]
     },
-    "2026-12-03": {
+    "2026-01-14": {
       "breakfast": [
         "Cinnamon Roll"
       ],
@@ -28,7 +88,7 @@
         "Crispy or Spicy Chicken Sandwich or Vegan Patty"
       ]
     },
-    "2026-12-04": {
+    "2026-01-15": {
       "breakfast": [
         "French Toast Sticks and Yogurt"
       ],
@@ -37,16 +97,15 @@
         "Cheese Filled Breadsticks with Marinara"
       ]
     },
-    "2026-12-07": {
+    "2026-01-18": {
       "breakfast": [
-        "Pancake Puffs"
+        "No school"
       ],
       "lunch": [
-        "Teriyaki Beef Bowl with Noodles and Steamed Broccoli",
-        "Crispy or Spicy Chicken Tenders"
+        "No school"
       ]
     },
-    "2026-12-08": {
+    "2026-01-19": {
       "breakfast": [
         "Breakfast Bagel Pizza"
       ],
@@ -57,7 +116,7 @@
         "Waffle Fries offered with all meals"
       ]
     },
-    "2026-12-09": {
+    "2026-01-20": {
       "breakfast": [
         "Chicken Biscuit"
       ],
@@ -65,16 +124,16 @@
         "Cheese, Beef Pepperoni, or Pineapple and Beef Pepperoni Pizza"
       ]
     },
-    "2026-12-10": {
+    "2026-01-21": {
       "breakfast": [
         "Croissant & Yogurt"
       ],
       "lunch": [
-        "Cheese or Beef Pepperoni Detroit Style Pizza",
+        "Tomato Soup with Cheese Filled Breadsticks",
         "Crispy or Spicy Chicken Sandwich or Vegan Patty"
       ]
     },
-    "2026-12-11": {
+    "2026-01-22": {
       "breakfast": [
         "Beef Sausage, Egg and Cheese Breakfast Wrap (Halal)"
       ],
@@ -83,26 +142,23 @@
         "Chicken Nuggets"
       ]
     },
-    "2026-12-14": {
+    "2026-01-25": {
       "breakfast": [
-        "Pancake Puffs"
+        "No school"
       ],
       "lunch": [
-        "Falafel Rice Bowl",
-        "Chicken Corn Dog"
+        "No school"
       ]
     },
-    "2026-12-15": {
+    "2026-01-26": {
       "breakfast": [
-        "Turkey Sausage Breakfast Biscuit Pocket"
+        "No school"
       ],
       "lunch": [
-        "Cheesy Garlic Bread",
-        "Cheeseburger, Hamburger, or Vegan Patty",
-        "Waffle Fries offered with all meals"
+        "No school"
       ]
     },
-    "2026-12-16": {
+    "2026-01-27": {
       "breakfast": [
         "Egg and Cheese Croissant Sandwich"
       ],
@@ -110,7 +166,7 @@
         "Cheese, Beef Pepperoni, or Veggie Pizza"
       ]
     },
-    "2026-12-17": {
+    "2026-01-28": {
       "breakfast": [
         "Cinnamon Roll"
       ],
@@ -119,85 +175,13 @@
         "Crispy or Spicy Chicken Sandwich or Vegan Patty"
       ]
     },
-    "2026-12-18": {
+    "2026-01-29": {
       "breakfast": [
         "French Toast Sticks and Yogurt"
       ],
       "lunch": [
         "Bean and Cheese or Beef and Cheese Nachos",
         "Cheese Filled Breadsticks with Marinara"
-      ]
-    },
-    "2026-12-21": {
-      "breakfast": [
-        "No school"
-      ],
-      "lunch": [
-        "No school"
-      ]
-    },
-    "2026-12-22": {
-      "breakfast": [
-        "No school"
-      ],
-      "lunch": [
-        "No school"
-      ]
-    },
-    "2026-12-23": {
-      "breakfast": [
-        "No school"
-      ],
-      "lunch": [
-        "No school"
-      ]
-    },
-    "2026-12-24": {
-      "breakfast": [
-        "No school"
-      ],
-      "lunch": [
-        "No school"
-      ]
-    },
-    "2026-12-25": {
-      "breakfast": [
-        "No school"
-      ],
-      "lunch": [
-        "No school"
-      ]
-    },
-    "2026-12-28": {
-      "breakfast": [
-        "No school"
-      ],
-      "lunch": [
-        "No school"
-      ]
-    },
-    "2026-12-29": {
-      "breakfast": [
-        "No school"
-      ],
-      "lunch": [
-        "No school"
-      ]
-    },
-    "2026-12-30": {
-      "breakfast": [
-        "No school"
-      ],
-      "lunch": [
-        "No school"
-      ]
-    },
-    "2026-12-31": {
-      "breakfast": [
-        "No school"
-      ],
-      "lunch": [
-        "No school"
       ]
     }
   }
