@@ -1,6 +1,6 @@
 """Turn menu-source.json (raw PDF text) into a clean menu.json keyed by date."""
-import json, re
-from datetime import datetime
+import json, os, re
+from datetime import datetime, timedelta
 
 MONTHS = ["january","february","march","april","may","june","july",
           "august","september","october","november","december"]
@@ -43,8 +43,24 @@ def group_items(lines, kind):
     # a mid-line "or" fragment like "Cheese , Beef Pepperoni, or Veggie Pizza" stays whole
     return items
 
-def parse_month(text, label, year):
-    month = next(i + 1 for i, m in enumerate(MONTHS) if m in label.lower())
+def find_month(label, text):
+    """Month number from the menu's label, or from the first line of its text."""
+    for source in (label, text.split("\n")[0] if text else ""):
+        for i, m in enumerate(MONTHS):
+            if m in source.lower():
+                return i + 1
+    return None
+
+def infer_year(month, updated):
+    """A January menu fetched in December belongs to next year (and vice versa)."""
+    year = updated.year
+    if month < updated.month - 6:
+        year += 1
+    elif month > updated.month + 6:
+        year -= 1
+    return year
+
+def parse_month(text, label, year, month):
     lines = text.split("\n")
     days, current = {}, None
     for line in lines:
@@ -66,16 +82,36 @@ def parse_month(text, label, year):
 
 def main():
     src = json.load(open("menu-source.json", encoding="utf-8"))
-    year = datetime.fromisoformat(src["updated"]).year
-    result = {"updated": src["updated"], "days": {}}
+    updated = datetime.fromisoformat(src["updated"])
+
+    # Keep menus from earlier runs so a month doesn't vanish when the school posts the next one.
+    days = {}
+    if os.path.exists("menu.json"):
+        try:
+            days = json.load(open("menu.json", encoding="utf-8")).get("days", {})
+        except ValueError:
+            days = {}
+
     for kind, info in src["menus"].items():
-        parsed = parse_month(info["text"], info["label"], year)
+        month = find_month(info.get("label", ""), info.get("text", ""))
+        if month is None:
+            print(f"Skipping {kind}: could not tell which month '{info.get('label')}' is for")
+            continue
+        year = infer_year(month, updated)
+        parsed = parse_month(info["text"], info["label"], year, month)
+        print(f"{kind}: {info.get('label')} -> {year}-{month:02d}, {len(parsed)} days")
         for date, ls in parsed.items():
-            day = result["days"].setdefault(date, {"breakfast": [], "lunch": []})
+            day = days.setdefault(date, {"breakfast": [], "lunch": []})
             if any("no school" in l.lower() for l in ls):
                 day[kind] = ["No school"]
             else:
                 day[kind] = group_items(ls, kind)
+
+    # Forget days more than ~6 weeks old.
+    cutoff = (updated.date() - timedelta(days=45)).isoformat()
+    days = {d: v for d, v in days.items() if d >= cutoff}
+
+    result = {"updated": src["updated"], "days": dict(sorted(days.items()))}
     json.dump(result, open("menu.json", "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     print(f"Wrote menu.json with {len(result['days'])} days")
 
